@@ -6,7 +6,9 @@ slurm-*.out
 
 # raw_data/ holds the public mouse test set (PRJDB17560) and IS committed.
 # Any other raw_data_*/ folder (full-size downloads, restricted data) stays out of git.
-raw_data_*/
+raw_data_*/*
+!raw_data_full/make_fulldata.sh
+!raw_data_full/README_full_data.txt
 
 # Pipeline outputs
 results_*/

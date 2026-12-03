@@ -12,7 +12,7 @@
 # Pipeline directories
 # ==========================
 PIPELINE_DIR="/rds/project/rds-O11U8YqSuCk/bioinformatics/pipelines/pipeline-bulkrnaseq-sm"
-CONFIG_FILE="$PIPELINE_DIR/config.yml"
+CONFIG_FILE="${CONFIG_FILE:-$PIPELINE_DIR/config.yml}"   # CONFIG_FILE=config_full.yml sbatch run.sh
 
 # ==========================
 # Resources
